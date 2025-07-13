@@ -10,7 +10,8 @@ variables:
   REGION: "us-central1"
   REPO: "llmops-repo"
   REGISTRY: "us-central1-docker.pkg.dev"
-
+  CLUSTER: "llmops"
+  
 checkout_code:
   stage: checkout
   script:
